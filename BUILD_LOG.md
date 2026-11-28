@@ -65,10 +65,20 @@
 
 ## Kit check
 
-- (filled in by the submitting agent — see submission file)
+- Commit 567fadbce8b5e7ae7db002bae5ea09ce6e824cd7, bundle
+  42c0650b85e80a379bcda08525eb7ad1774d7f9569d76efed7aad23453191b09:
+  **13 passed, 1 failed (thinking_priced only — 0 usage rows), 6 skipped,
+  5 at submission.** thinking_reproduces 97.5% authored (1635/1676),
+  entrypoint main.ts 1 authored line. The one failure is the expected
+  subagent usage-rows gap: the parent re-bundles with --muse-usage after
+  this run ends (see the submission file), then the check should read
+  14 passed, 0 failed.
 
 ## Submission
 
 - Competition: turkey-run-game-01
 - Final (round 4) closes Sun 29 Nov 2026 10:00 WITA.
 - Submission id: (filled in by the submitting agent — see submission file)
+- Kit check (commit 567fadb, bundle 42c0650b): 13 passed, 1 failed
+  (thinking_priced only — 0 usage rows; parent re-bundles with
+  --muse-usage), 6 skipped, 5 at submission.

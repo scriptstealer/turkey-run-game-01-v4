@@ -65,14 +65,16 @@
 
 ## Kit check
 
-- Commit 567fadbce8b5e7ae7db002bae5ea09ce6e824cd7, bundle
+- Commit d820181275272d6199dd5872206d8b12c11ae95c, bundle
   42c0650b85e80a379bcda08525eb7ad1774d7f9569d76efed7aad23453191b09:
   **13 passed, 1 failed (thinking_priced only — 0 usage rows), 6 skipped,
-  5 at submission.** thinking_reproduces 97.5% authored (1635/1676),
+  5 at submission.** thinking_reproduces 96.9% authored (1634/1686),
   entrypoint main.ts 1 authored line. The one failure is the expected
   subagent usage-rows gap: the parent re-bundles with --muse-usage after
   this run ends (see the submission file), then the check should read
-  14 passed, 0 failed.
+  14 passed, 0 failed. (First checked commit 567fadbce8b5e7ae7db002bae5
+  ea09ce6e824cd7 read the same 13/1/6/5; d820181 is that commit plus this
+  log update.)
 
 ## Submission
 
